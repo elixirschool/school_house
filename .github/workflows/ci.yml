@@ -13,9 +13,9 @@ on:
 
 env:
   CACHE_VERSION: v1
-  ELIXIR_VERSION: '1.14.1'
+  ELIXIR_VERSION: '1.18.4'
   MIX_ENV: test
-  OTP_VERSION: '25'
+  OTP_VERSION: '27.3.4.1'
 
 concurrency:
   group: ${{ github.head_ref || github.run_id }}
@@ -40,6 +40,7 @@ jobs:
         with:
           otp-version: ${{ env.OTP_VERSION }}
           elixir-version: ${{ env.ELIXIR_VERSION }}
+          version-type: strict
       - id: cache
         uses: actions/cache@v3
         with:
@@ -66,6 +67,7 @@ jobs:
         with:
           otp-version: ${{ env.OTP_VERSION }}
           elixir-version: ${{ env.ELIXIR_VERSION }}
+          version-type: strict
       - id: cache
         uses: actions/cache@v3
         with:
@@ -92,6 +94,7 @@ jobs:
         with:
           otp-version: ${{ env.OTP_VERSION }}
           elixir-version: ${{ env.ELIXIR_VERSION }}
+          version-type: strict
       - id: cache
         uses: actions/cache@v3
         with:
@@ -118,6 +121,7 @@ jobs:
         with:
           otp-version: ${{ env.OTP_VERSION }}
           elixir-version: ${{ env.ELIXIR_VERSION }}
+          version-type: strict
       - id: cache
         uses: actions/cache@v3
         with:
